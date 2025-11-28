@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Belize Monthly Rainfall</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>Belize Monthly Rainfall</h1>
+
+  <div class="controls">
+    <label for="district-select">Select District:</label>
+    <select id="district-select">
+      <!-- populated by script -->
+    </select>
+
+    <button id="export-png">Export PNG</button>
+  </div>
+
+  <div id="chart-container">
+    <div id="chart"></div>
+    <div id="legend"></div>
+  </div>
+
+  <script>
+    // Local CSV path (file you uploaded)
+    const dataUrl = "belize_city_monthly_rainfall.csv";
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
